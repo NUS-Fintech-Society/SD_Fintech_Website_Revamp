@@ -24,20 +24,8 @@ const excoData: ExcoData = {
       people: [
         {
           role: 'PRESIDENT',
-          name: 'Lim Teng Hong (Kevin)',
-          imgSrc: '/images/about/president.jpeg',
-          linkedin: 'https://www.linkedin.com/in/teng-hong-lim/',
-        },
-      ],
-    },
-    {
-      header: 'Technology Wing',
-      people: [
-        {
-          role: 'VICE PRESIDENT (TECH)',
-          name: 'Ryan Darius Lim',
-          imgSrc: '/images/about/techwing.jpg',
-          linkedin: 'https://www.linkedin.com/in/ryan-darius-lim/',
+          name: 'Duan Shuo',
+          imgSrc: '/images/about/ay2627/duan-shuo-ml.jpg',
         },
       ],
     },
@@ -46,15 +34,14 @@ const excoData: ExcoData = {
       people: [
         {
           role: 'CO-DIRECTOR (BC)',
-          name: 'Chu Wei Rong',
-          imgSrc: '/images/about/blockchain1.jpg',
-          linkedin: 'https://www.linkedin.com/in/wei-rong-chu/',
+          name: 'Lim Jing Yuan',
+          imgSrc: '/images/about/ay2627/lim-jing-yuan.jpg',
+          linkedin: 'https://www.linkedin.com/in/lim-jing-yuan-5769a4226/',
         },
         {
           role: 'CO-DIRECTOR (BC)',
-          name: 'Jefferson Lee',
-          imgSrc: '/images/about/blockchain2.jpg',
-          linkedin: 'https://www.linkedin.com/in/jeplee/',
+          name: 'Yeoh Khang Sian',
+          imgSrc: '/images/about/ay2627/khang-sian.jpg',
         },
       ],
     },
@@ -63,15 +50,14 @@ const excoData: ExcoData = {
       people: [
         {
           role: 'CO-DIRECTOR (ML)',
-          name: 'Leo Qiyi Joel',
-          imgSrc: '/images/about/ml1.jpeg',
-          linkedin: 'https://www.linkedin.com/in/joel-qiyi-leo/',
+          name: 'Duan Shuo',
+          imgSrc: '/images/about/ay2627/duan-shuo-ml.jpg',
         },
         {
           role: 'CO-DIRECTOR (ML)',
-          name: 'Darren Sng',
-          imgSrc: '/images/about/ml2.jpeg',
-          linkedin: 'https://www.linkedin.com/in/darren-sng/',
+          name: 'Lee Sean Joe',
+          imgSrc: '/images/about/ay2627/lee-sean-joe.jpg',
+          linkedin: 'https://www.linkedin.com/in/leeseanjoe/',
         },
       ],
     },
@@ -80,43 +66,21 @@ const excoData: ExcoData = {
       people: [
         {
           role: 'CO-DIRECTOR (QUANT)',
-          name: 'Manimaran Pramoth',
-          imgSrc: '/images/about/quant1.jpeg',
-          linkedin: 'https://www.linkedin.com/in/manimaran-pranoth/',
+          name: 'Wang Jun Feng',
+          imgSrc: '/images/about/ay2627/wang-jun-feng.jpg',
+          linkedin: 'https://www.linkedin.com/in/jun-feng-wang-20235a168/',
         },
         {
           role: 'CO-DIRECTOR (QUANT)',
-          name: 'Jeron Liaw',
-          imgSrc: '/images/about/quant2.jpeg',
-          linkedin: 'https://www.linkedin.com/in/jeron-liaw-6ab736250/',
-        },
-      ],
-    },
-    {
-      header: 'Software Development',
-      people: [
-        {
-          role: 'CO-DIRECTOR (SD)',
-          name: 'Samuel Then Shi Jie',
-          imgSrc: '/images/about/sd1.jpg',
-          linkedin: 'https://www.linkedin.com/in/samuel-then-shi-jie/',
+          name: 'To Bao Chau',
+          imgSrc: '/images/about/ay2627/to-bao-chau.jpg',
+          linkedin: 'https://www.linkedin.com/in/baochau-to/',
         },
         {
-          role: 'CO-DIRECTOR (SD)',
-          name: 'Damian Liew Cho Xiang',
-          imgSrc: '/images/about/sd2.jpeg',
-          linkedin: 'https://www.linkedin.com/in/damiancxliew/',
-        },
-      ],
-    },
-    {
-      header: 'Operation Wing',
-      people: [
-        {
-          role: 'VICE PRESIDENT (OPS)',
-          name: 'Chan Wei Guang',
-          imgSrc: '/images/about/opwing.jpeg',
-          linkedin: 'https://www.linkedin.com/in/chanweiguang/',
+          role: 'CO-DIRECTOR (QUANT)',
+          name: 'Gwenyth Tan Yang Min',
+          imgSrc: '/images/about/ay2627/gwenyth-tan.jpg',
+          linkedin: 'https://www.linkedin.com/in/gwenyth-tan/',
         },
       ],
     },
@@ -125,15 +89,15 @@ const excoData: ExcoData = {
       people: [
         {
           role: 'CO-DIRECTOR (ER)',
-          name: 'Stella Woon',
-          imgSrc: '/images/about/er1.jpeg',
-          linkedin: 'https://www.linkedin.com/in/stellawoon',
+          name: 'Chin Yong Wei',
+          imgSrc: '/images/about/ay2627/chin-yong-wei.jpg',
+          linkedin: 'https://www.linkedin.com/in/chin-yong-wei/',
         },
         {
           role: 'CO-DIRECTOR (ER)',
-          name: 'Delia Tan',
-          imgSrc: '/images/about/er2.jpeg',
-          linkedin: 'https://www.linkedin.com/in/deliatan',
+          name: 'Yu Tingan',
+          imgSrc: '/images/about/ay2627/yu-tingan.jpg',
+          linkedin: 'https://www.linkedin.com/in/tingan-yu/',
         },
       ],
     },
@@ -142,15 +106,15 @@ const excoData: ExcoData = {
       people: [
         {
           role: 'CO-DIRECTOR (IA)',
-          name: 'Gwen Thai Khai Xuen',
-          imgSrc: '/images/about/ia1.jpeg',
-          linkedin: 'https://www.linkedin.com/in/gwen-thai-khai-xuen-3793871bb',
+          name: 'Diego Leong Chun Hao',
+          imgSrc: '/images/about/ay2627/diego-leong.jpg',
+          linkedin: 'https://www.linkedin.com/in/leongchunhao/',
         },
         {
           role: 'CO-DIRECTOR (IA)',
-          name: 'Steven Nathanael Mulyadi',
-          imgSrc: '/images/about/ia2.jpeg',
-          linkedin: 'https://www.linkedin.com/in/stevennathanaelmulyadi',
+          name: 'Bryan Lim Wei Ming',
+          imgSrc: '/images/about/ay2627/bryan-lim.jpg',
+          linkedin: 'https://www.linkedin.com/in/bryan-lwm/',
         },
       ],
     },

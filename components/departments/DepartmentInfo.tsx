@@ -7,6 +7,7 @@ import DeptCarousel from '@components/departments/carousel';
 
 const DepartmentInfo = ({
   name,
+  notice,
   logo,
   purpose,
   vision,
@@ -21,6 +22,12 @@ const DepartmentInfo = ({
         </div>
         <h1 className="ml-4 mt-3 border-b-2 border-[#002750] sm:ml-6 sm:mt-10 sm:border-b-4 sm:text-6xl sm:leading-[4.538rem]">{`${name}`}</h1>
       </div>
+
+      {notice && (
+        <p className="mt-6 w-fit rounded-full bg-[#004C98] px-4 py-2 text-sm font-semibold text-white sm:px-6 sm:text-xl">
+          {notice}
+        </p>
+      )}
 
       <div className="mt-10 grid grid-cols-1 flex-row gap-4 sm:gap-x-20 md:grid-cols-2">
         <div className="relative flex h-full flex-1 flex-col gap-8 rounded-xl bg-[#090071]/70 p-8 text-white sm:rounded-[20px] sm:p-12">

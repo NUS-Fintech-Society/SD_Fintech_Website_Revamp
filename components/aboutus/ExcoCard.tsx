@@ -8,7 +8,7 @@ interface ExcoCardProps {
 
 const ExcoCard = ({ data }: ExcoCardProps) => {
   return (
-    <div className="flex flex-row justify-center gap-x-5 overflow-x-auto py-4 sm:gap-x-16">
+    <div className="flex flex-row flex-wrap justify-center gap-5 py-4 sm:gap-x-16 sm:gap-y-10">
       {data.map((item: any, index: number) => (
         <div
           className="flex size-[150px] flex-col items-center justify-center rounded-[13.18px] leading-tight shadow-[0_2px_20px_3px_rgba(0,0,0,0.1)] sm:size-[350px] sm:rounded-[20px]"
@@ -26,8 +26,13 @@ const ExcoCard = ({ data }: ExcoCardProps) => {
             {item.role}
           </h3>
           <h3 className="flex items-center justify-center text-[6px] font-bold text-black sm:text-xl">
-            {item.name} &nbsp;
-            {item.linkedin && <LinkedInLogo link={item.linkedin} />}
+            {item.name}
+            {item.linkedin && (
+              <>
+                &nbsp;
+                <LinkedInLogo link={item.linkedin} />
+              </>
+            )}
           </h3>
         </div>
       ))}

@@ -15,16 +15,15 @@ const departmentsData: DepartmentsData = {
         'To become a leading student-driven hub for applied machine learning in fintech by leading research and development of machine learning applications tailored for financial systems and cultivating talent by equipping students with hands-on projects, mentorship, and industry exposure.',
       directors: [
         {
-          src: '/images/about/ml1.jpeg',
-          alt: 'Image of director',
-          directorName: 'Leo Qiyi Joel',
-          linkedin: 'https://www.linkedin.com/in/joel-qiyi-leo/',
+          src: '/images/about/ay2627/duan-shuo-ml.jpg',
+          alt: 'Photo of Duan Shuo',
+          directorName: 'Duan Shuo',
         },
         {
-          src: '/images/about/ml2.jpeg',
-          alt: 'Image of director',
-          directorName: 'Darren Sng',
-          linkedin: 'https://www.linkedin.com/in/darren-sng/',
+          src: '/images/about/ay2627/lee-sean-joe.jpg',
+          alt: 'Photo of Lee Sean Joe',
+          directorName: 'Lee Sean Joe',
+          linkedin: 'https://www.linkedin.com/in/leeseanjoe/',
         },
       ],
       roles: [
@@ -33,7 +32,108 @@ const departmentsData: DepartmentsData = {
         'Machine Learning Analyst',
         'Machine Learning Trainee',
       ],
+      structure: [
+        {
+          name: 'Project Branch',
+          description: 'Four project teams building applied AI for finance.',
+          teams: [
+            { name: 'MarketVerse', leads: ['Arshelle'] },
+            { name: 'AI Treasury', leads: ['Aanya', 'Danvern'] },
+            {
+              name: 'Instant Checkout Credit Engine',
+              leads: ['Ariel', 'Evan'],
+            },
+            { name: 'The Desk', leads: ['Karan'] },
+          ],
+        },
+        {
+          name: 'Training Branch',
+          description:
+            'Machine learning workshops, assignments and a capstone.',
+          teams: [
+            { name: 'Training Heads', leads: ['Edbert', 'Jeremiah'] },
+            { name: 'Machine Learning Trainees', leads: [] },
+          ],
+        },
+      ],
       projects: [
+        {
+          projectName: 'MarketVerse',
+          year: '26/27',
+          summary:
+            'A research-grade multi-agent simulator where users, creators, sellers, advertisers and the platform interact over 30-day episodes, so that ecosystem-level policies can be stress-tested before deployment.',
+          htmlContent:
+            '<p>A research-grade multi-agent simulator where users, creators, sellers, advertisers and the platform interact over 30-day episodes, so that ecosystem-level policies can be stress-tested before deployment.</p>',
+          projectImage: [
+            {
+              src: '/images/departments/projectImages/machineLearning/marketverse.png',
+              alt: 'Illustrated cover for MarketVerse',
+              height: '500',
+              width: '440',
+            },
+          ],
+          members: [],
+          collaborations: [],
+          category: 'Ongoing',
+        },
+        {
+          projectName: 'AI Treasury',
+          year: '26/27',
+          summary:
+            'Decision support for businesses with recurring cross-border payments. It estimates short-term USD/SGD risk and helps them choose to pay now, wait, split the payment or hedge.',
+          htmlContent:
+            '<p>Decision support for businesses with recurring cross-border payments. It estimates short-term USD/SGD risk and helps them choose to pay now, wait, split the payment or hedge.</p>',
+          projectImage: [
+            {
+              src: '/images/departments/projectImages/machineLearning/ai-treasury.png',
+              alt: 'Illustrated cover for AI Treasury',
+              height: '500',
+              width: '440',
+            },
+          ],
+          members: [],
+          collaborations: [],
+          category: 'Ongoing',
+        },
+        {
+          projectName: 'Instant Checkout Credit Engine',
+          year: '26/27',
+          summary:
+            'A real-time, multimodal credit-risk engine that fuses structured cash-flow features with transaction-text signals to score thin-file borrowers at checkout, with an explanation for every decision.',
+          htmlContent:
+            '<p>A real-time, multimodal credit-risk engine that fuses structured cash-flow features with transaction-text signals to score thin-file borrowers at checkout, with an explanation for every decision.</p>',
+          projectImage: [
+            {
+              src: '/images/departments/projectImages/machineLearning/instant-checkout-credit-engine.png',
+              alt: 'Illustrated cover for Instant Checkout Credit Engine',
+              height: '500',
+              width: '440',
+            },
+          ],
+          members: [],
+          collaborations: [],
+          category: 'Ongoing',
+        },
+        {
+          projectName: 'The Desk',
+          year: '26/27',
+          summary:
+            'A live quantamental research system combining audited earnings-call NLP, human fundamental models and price-implied expectations, to ask what a stock price already assumes.',
+          htmlContent:
+            '<p>A live quantamental research system combining audited earnings-call NLP, human fundamental models and price-implied expectations, to ask what a stock price already assumes.</p>',
+          projectImage: [
+            {
+              src: '/images/departments/projectImages/machineLearning/the-desk.png',
+              alt: 'Illustrated cover for The Desk',
+              height: '500',
+              width: '440',
+            },
+          ],
+          members: [],
+          collaborations: [],
+          category: 'Ongoing',
+        },
+
         {
           projectName: 'Asset Recommendation',
           year: '25/26',
@@ -73,7 +173,7 @@ const departmentsData: DepartmentsData = {
             },
           ],
           collaborations: [],
-          category: 'Ongoing',
+          category: 'Past',
         },
         {
           projectName: 'Agentic Research Analyst ',
@@ -104,7 +204,7 @@ const departmentsData: DepartmentsData = {
             },
           ],
           collaborations: [],
-          category: 'Ongoing',
+          category: 'Past',
         },
         {
           projectName: 'Oil Price Prediction ',
@@ -129,7 +229,7 @@ const departmentsData: DepartmentsData = {
             // },
           ],
           collaborations: [],
-          category: 'Ongoing',
+          category: 'Past',
         },
         {
           projectName: 'Crowd-Based Trading',
@@ -169,7 +269,7 @@ const departmentsData: DepartmentsData = {
             },
           ],
           collaborations: [],
-          category: 'Ongoing',
+          category: 'Past',
         },
         {
           projectName: 'FX Algorithmic Trading with Machine Learning Models',
@@ -293,19 +393,32 @@ const departmentsData: DepartmentsData = {
       vision: 'To build a community of blockchain enthusiasts within NUS',
       directors: [
         {
-          src: '/images/about/blockchain1.jpg',
-          alt: 'Image of director',
-          directorName: 'Wei Rong Chu',
-          linkedin: 'https://www.linkedin.com/in/wei-rong-chu/',
+          src: '/images/about/ay2627/lim-jing-yuan.jpg',
+          alt: 'Photo of Lim Jing Yuan',
+          directorName: 'Lim Jing Yuan',
+          linkedin: 'https://www.linkedin.com/in/lim-jing-yuan-5769a4226/',
         },
         {
-          src: '/images/about/blockchain2.jpg',
-          alt: 'Image of director',
-          directorName: 'Jefferson Lee',
-          linkedin: 'https://www.linkedin.com/in/jeplee/',
+          src: '/images/about/ay2627/khang-sian.jpg',
+          alt: 'Photo of Yeoh Khang Sian',
+          directorName: 'Yeoh Khang Sian',
         },
       ],
       roles: ['Research Analyst', 'Blockchain Developer'],
+      structure: [
+        {
+          name: 'Research Analyst',
+          description:
+            'Researches blockchain protocols and publishes regular protocol coverage.',
+          teams: [],
+        },
+        {
+          name: 'Blockchain Developer',
+          description:
+            'Gets hands-on with blockchain protocols to build projects and take part in cross-university hackathons.',
+          teams: [],
+        },
+      ],
       projects: [
         {
           projectName: 'Xfers NUS Transaction Risk Detection Website',
@@ -353,7 +466,7 @@ const departmentsData: DepartmentsData = {
               companyName: 'xfers',
             },
           ],
-          category: '',
+          category: 'Past',
         },
         // {
         //   projectName: 'ABCDao',
@@ -519,7 +632,7 @@ const departmentsData: DepartmentsData = {
             },
           ],
           collaborations: [],
-          category: 'Ongoing',
+          category: 'Past',
         },
         // {
         //   projectName: 'NFT Collection for Charity',
@@ -576,6 +689,7 @@ const departmentsData: DepartmentsData = {
     {
       name: 'Software Development',
       path: 'software',
+      notice: 'Opens in Semester 2',
       logo: {
         src: '/images/departments/departmentLogos/SD-main-icon.jpg',
         alt: 'SD logo',
@@ -584,20 +698,8 @@ const departmentsData: DepartmentsData = {
         'Provide opportunities for members to collaborate with external firms on fintech software projects and maintain production applications',
       vision:
         'To create a community of enthusiast developers who are passionate about learning and building fintech applications and products',
-      directors: [
-        {
-          src: '/images/about/sd1.jpg',
-          alt: 'Image of director',
-          directorName: 'Samuel Then Shi Jie',
-          linkedin: 'https://www.linkedin.com/in/samuel-then-shi-jie/',
-        },
-        {
-          src: '/images/about/sd2.jpeg',
-          alt: 'Image of director',
-          directorName: 'Damian Liew Cho Xiang',
-          linkedin: 'https://www.linkedin.com/in/damiancxliew/',
-        },
-      ],
+      // Opens in Semester 2; add the AY26/27 co-directors then.
+      directors: [],
       roles: [
         'Product Manager',
         'Technical Lead',
@@ -622,7 +724,7 @@ const departmentsData: DepartmentsData = {
           ],
           members: [],
           collaborations: [],
-          category: 'Ongoing',
+          category: 'Past',
         },
         {
           projectName: 'Heymax Telebot',
@@ -641,7 +743,7 @@ const departmentsData: DepartmentsData = {
           ],
           members: [],
           collaborations: [],
-          category: 'Ongoing',
+          category: 'Past',
         },
         {
           projectName: 'ELEOS: An E-Commerce Platform',
@@ -691,7 +793,7 @@ const departmentsData: DepartmentsData = {
             },
           ],
           collaborations: [],
-          category: 'Ongoing',
+          category: 'Past',
         },
         {
           projectName: 'NFS Website',
@@ -716,7 +818,7 @@ const departmentsData: DepartmentsData = {
             },
           ],
           collaborations: [],
-          category: 'Ongoing',
+          category: 'Past',
         },
         {
           projectName: 'Insurtech Computer Vision',
@@ -849,21 +951,35 @@ const departmentsData: DepartmentsData = {
         'Widen the outreach and expand FinTech Society’s network both within the NUS community and with industry partners.',
       directors: [
         {
-          src: '/images/about/er1.jpeg',
-          alt: 'Image of director1',
-          directorName: 'Stella Woon',
-          linkedin: 'https://www.linkedin.com/in/stellawoon',
+          src: '/images/about/ay2627/chin-yong-wei.jpg',
+          alt: 'Photo of Chin Yong Wei',
+          directorName: 'Chin Yong Wei',
+          linkedin: 'https://www.linkedin.com/in/chin-yong-wei/',
         },
         {
-          src: '/images/about/er2.jpeg',
-          alt: 'Image of director2',
-          directorName: 'Delia Tan',
-          linkedin: 'https://www.linkedin.com/in/deliatan',
+          src: '/images/about/ay2627/yu-tingan.jpg',
+          alt: 'Photo of Yu Tingan',
+          directorName: 'Yu Tingan',
+          linkedin: 'https://www.linkedin.com/in/tingan-yu/',
         },
       ],
       roles: [
         'Business Development Lead/\u200BExecutive',
-        'Marketing Lead/\u200BExecutive',
+        'Publicity Lead/\u200BExecutive',
+      ],
+      structure: [
+        {
+          name: 'Business Development',
+          description:
+            'Builds and manages partnerships with companies, and plans collaborations, workshops and talks for members.',
+          teams: [],
+        },
+        {
+          name: 'Publicity',
+          description:
+            'Creates content across Instagram and LinkedIn, and covers the society’s events, projects and milestones.',
+          teams: [],
+        },
       ],
       projects: [
         {
@@ -900,7 +1016,7 @@ const departmentsData: DepartmentsData = {
               companyName: 'MAS',
             },
           ],
-          category: '',
+          category: 'Past',
         },
         {
           projectName: 'NUS FinTech Month',
@@ -930,7 +1046,7 @@ const departmentsData: DepartmentsData = {
             },
           ],
           collaborations: [],
-          category: '',
+          category: 'Past',
         },
       ],
     },
@@ -947,24 +1063,42 @@ const departmentsData: DepartmentsData = {
         'Organise programmes and workshops to introduce FinTech to the wider community.',
       directors: [
         {
-          src: '/images/about/ia1.jpeg',
-          alt: 'Image of director',
-          directorName: 'Gwen Thai Khai Xuen',
-          linkedin: 'https://www.linkedin.com/in/gwen-thai-khai-xuen-3793871bb',
+          src: '/images/about/ay2627/diego-leong.jpg',
+          alt: 'Photo of Diego Leong Chun Hao',
+          directorName: 'Diego Leong Chun Hao',
+          linkedin: 'https://www.linkedin.com/in/leongchunhao/',
         },
         {
-          src: '/images/about/ia2.jpeg',
-          alt: 'Image of director',
-          directorName: 'Steven Nathanael Mulyadi',
-          linkedin: 'https://www.linkedin.com/in/stevennathanaelmulyadi',
+          src: '/images/about/ay2627/bryan-lim.jpg',
+          alt: 'Photo of Bryan Lim Wei Ming',
+          directorName: 'Bryan Lim Wei Ming',
+          linkedin: 'https://www.linkedin.com/in/bryan-lwm/',
         },
       ],
       roles: [
-        'Project Management Lead/Executives',
-        'Talent Management Lead/Executives',
         'Finance Lead/Executives',
-        'Community Development Lead/Executives',
-        'Product Manager',
+        'Logistics Lead/Executives',
+        'Project Management Executive',
+      ],
+      structure: [
+        {
+          name: 'Finance',
+          description:
+            'Looks after the society’s budget, spending and financial documentation.',
+          teams: [],
+        },
+        {
+          name: 'Logistics',
+          description:
+            'Secures venues, equipment and everything else our events need to run smoothly.',
+          teams: [],
+        },
+        {
+          name: 'Project Management',
+          description:
+            'Plans and delivers society events, including the NUS Fintech Summit.',
+          teams: [],
+        },
       ],
       projects: [
         {
@@ -1001,7 +1135,7 @@ const departmentsData: DepartmentsData = {
               companyName: 'MAS',
             },
           ],
-          category: '',
+          category: 'Past',
         },
         {
           projectName: 'NUS FinTech Month',
@@ -1031,7 +1165,7 @@ const departmentsData: DepartmentsData = {
             },
           ],
           collaborations: [],
-          category: '',
+          category: 'Past',
         },
       ],
     },
@@ -1043,25 +1177,136 @@ const departmentsData: DepartmentsData = {
         alt: 'Internal Logo',
       },
       purpose:
-        'Our purpose is to empower quantitative enthusiasts to explore, innovate, and excel in a supportive and dynamic environment.',
+        'To cultivate a supportive environment for members to develop quantitative finance skills and foster connections.',
       vision:
-        'We envision a future where our team leads the forefront of quantitative analysis, transforming ideas into impactful solutions through collaboration and shared passion.',
+        'To be the foremost student-led quantitative finance group, advancing knowledge and practical application in FinTech.',
       directors: [
         {
-          src: '/images/about/quant1.jpeg',
-          alt: 'Image of director',
-          directorName: 'Manimaran Pramoth',
-          linkedin: 'https://www.linkedin.com/in/manimaran-pranoth/',
+          src: '/images/about/ay2627/wang-jun-feng.jpg',
+          alt: 'Photo of Wang Jun Feng',
+          directorName: 'Wang Jun Feng',
+          linkedin: 'https://www.linkedin.com/in/jun-feng-wang-20235a168/',
         },
         {
-          src: '/images/about/quant2.jpeg',
-          alt: 'Image of director',
-          directorName: 'Jeron Liaw',
-          linkedin: 'https://www.linkedin.com/in/jeron-liaw-6ab736250/',
+          src: '/images/about/ay2627/to-bao-chau.jpg',
+          alt: 'Photo of To Bao Chau',
+          directorName: 'To Bao Chau',
+          linkedin: 'https://www.linkedin.com/in/baochau-to/',
+        },
+        {
+          src: '/images/about/ay2627/gwenyth-tan.jpg',
+          alt: 'Photo of Gwenyth Tan Yang Min',
+          directorName: 'Gwenyth Tan Yang Min',
+          linkedin: 'https://www.linkedin.com/in/gwenyth-tan/',
         },
       ],
-      roles: ['Quant Leads', 'Quant Researcher', 'Quant Developer'],
-      projects: [],
+      roles: ['Quant Leads', 'Quant Developer'],
+      structure: [
+        {
+          name: 'Project Branch',
+          description:
+            'Four project teams in quantitative research and trading.',
+          teams: [
+            {
+              name: 'Machine Learning for Equity Selection',
+              leads: ['Toby', 'Kieran'],
+            },
+            {
+              name: 'Factor-Based Statistical Arbitrage',
+              leads: ['Xu Siyi', 'Choubey'],
+            },
+            { name: 'Tokenised Stock Arbitrage', leads: ['Emma'] },
+            {
+              name: 'Capturing the Variance Risk Premium',
+              leads: ['Rohit', 'Joshua'],
+            },
+          ],
+        },
+        {
+          name: 'Training Branch',
+          description:
+            'Quantitative finance workshops and competition training.',
+          teams: [],
+        },
+      ],
+      projects: [
+        {
+          projectName: 'Machine Learning for Equity Selection',
+          year: '26/27',
+          summary:
+            'Ranks equities using momentum, value, volatility, liquidity and sentiment features, then tests a long-short strategy that buys higher-ranked and shorts lower-ranked stocks.',
+          htmlContent:
+            '<p>Ranks equities using momentum, value, volatility, liquidity and sentiment features, then tests a long-short strategy that buys higher-ranked and shorts lower-ranked stocks.</p>',
+          projectImage: [
+            {
+              src: '/images/departments/projectImages/quant/ml-equity-selection.png',
+              alt: 'Illustrated cover for Machine Learning for Equity Selection',
+              height: '500',
+              width: '440',
+            },
+          ],
+          members: [],
+          collaborations: [],
+          category: 'Ongoing',
+        },
+        {
+          projectName: 'Factor-Based Statistical Arbitrage',
+          year: '26/27',
+          summary:
+            'Applies PCA to equity returns to isolate common factors, then models the residuals for mean reversion and generates z-score-based long-short signals.',
+          htmlContent:
+            '<p>Applies PCA to equity returns to isolate common factors, then models the residuals for mean reversion and generates z-score-based long-short signals.</p>',
+          projectImage: [
+            {
+              src: '/images/departments/projectImages/quant/factor-based-statistical-arbitrage.png',
+              alt: 'Illustrated cover for Factor-Based Statistical Arbitrage',
+              height: '500',
+              width: '440',
+            },
+          ],
+          members: [],
+          collaborations: [],
+          category: 'Ongoing',
+        },
+        {
+          projectName: 'Tokenised Stock Arbitrage',
+          year: '26/27',
+          summary:
+            'Compares tokenised-stock prices with their underlying equities to investigate basis convergence, hedged exposure and inventory-aware market making.',
+          htmlContent:
+            '<p>Compares tokenised-stock prices with their underlying equities to investigate basis convergence, hedged exposure and inventory-aware market making.</p>',
+          projectImage: [
+            {
+              src: '/images/departments/projectImages/quant/tokenised-stock-arbitrage.png',
+              alt: 'Illustrated cover for Tokenised Stock Arbitrage',
+              height: '500',
+              width: '440',
+            },
+          ],
+          members: [],
+          collaborations: [],
+          category: 'Ongoing',
+        },
+        {
+          projectName: 'Capturing the Variance Risk Premium',
+          year: '26/27',
+          summary:
+            'Investigates systematic option-selling strategies and dynamic delta hedging on CME futures, beginning with a short straddle.',
+          htmlContent:
+            '<p>Investigates systematic option-selling strategies and dynamic delta hedging on CME futures, beginning with a short straddle.</p>',
+          projectImage: [
+            {
+              src: '/images/departments/projectImages/quant/variance-risk-premium.png',
+              alt: 'Illustrated cover for Capturing the Variance Risk Premium',
+              height: '500',
+              width: '440',
+            },
+          ],
+          members: [],
+          collaborations: [],
+          category: 'Ongoing',
+        },
+      ],
     },
   ],
 };

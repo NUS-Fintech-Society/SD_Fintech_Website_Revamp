@@ -44,6 +44,7 @@ const homeData: HomeData = {
     {
       name: 'Software Development',
       path: 'software',
+      notice: 'Opens in Semester 2',
       wingType: WingType.Technical,
       coverImage: {
         src: '/images/departments/departmentCovers/SD.jpg',

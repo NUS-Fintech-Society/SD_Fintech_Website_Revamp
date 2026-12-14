@@ -20,6 +20,7 @@ interface Department {
   };
   name: string;
   path: string;
+  notice?: string;
   wingType: WingType,
   cardDescription: string;
   popupDescription: string;
