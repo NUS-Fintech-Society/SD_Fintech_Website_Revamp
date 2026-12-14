@@ -40,8 +40,13 @@ const AboutPage = () => {
 
       <MaxWidth>
         <div className="mb-8 mt-3 flex flex-wrap  text-[24.48px] font-bold leading-8 text-[#002750] sm:ml-4">
-          <div className="relative h-[52px] w-[68.88px] sm:h-[139px] sm:w-[184px]">
-            <Image src="/images/about/main_icon.jpg" alt="Logo" layout="fill" />
+          <div className="relative size-[64px] sm:size-[139px]">
+            <Image
+              src="/images/soc-bg.jpg"
+              alt="NUS School of Computing building"
+              layout="fill"
+              className="crop-photo rounded-lg"
+            />
           </div>
           <h1 className="ml-4 mt-3 border-b-2 border-[#002750] sm:ml-6 sm:mt-10 sm:border-b-4 sm:text-6xl sm:leading-[4.538rem]">
             About Us
@@ -52,11 +57,11 @@ const AboutPage = () => {
             {/* landing bg */}
             <div className="size-[300px] sm:size-[400px]">
               <Image
-                src="/images/soc-bg.jpg"
-                alt="Insert Photo Here"
+                src="/images/about/ay2627/exco-group.jpg"
+                alt="NUS Fintech Society Executive Committee AY26/27"
                 height={500}
                 width={500}
-                className="crop-photo rounded-3xl"
+                className="rounded-3xl"
               />
             </div>
           </div>
@@ -152,8 +157,6 @@ const AboutPage = () => {
 
         <Title title="TECHNOLOGY WING" />
 
-        {excoData && <ExcoCard data={excoData[EXCO_ENUM.TECHWING].people} />}
-
         <SmallerTitle title="BLOCKCHAIN" />
 
         {excoData && <ExcoCard data={excoData[EXCO_ENUM.BLOCKCHAIN].people} />}
@@ -166,13 +169,7 @@ const AboutPage = () => {
 
         {excoData && <ExcoCard data={excoData[EXCO_ENUM.QUANT].people} />}
 
-        <SmallerTitle title="SOFTWARE DEVELOPMENT" />
-
-        {excoData && <ExcoCard data={excoData[EXCO_ENUM.SD].people} />}
-
         <Title title="OPERATIONS WING" />
-
-        {excoData && <ExcoCard data={excoData[EXCO_ENUM.OPSWING].people} />}
 
         <SmallerTitle title="EXTERNAL RELATIONS" />
 
@@ -182,7 +179,7 @@ const AboutPage = () => {
 
         {excoData && <ExcoCard data={excoData[EXCO_ENUM.IA].people} />}
 
-        <div className='mb-20'></div>
+        <div className="mb-20"></div>
       </MaxWidth>
     </>
   );

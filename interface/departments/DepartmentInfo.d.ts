@@ -1,5 +1,6 @@
 export interface DepartmentInfoProps {
     name: string;
+    notice?: string;
     logo: {
         src: string;
         alt: string;
@@ -10,7 +11,7 @@ export interface DepartmentInfoProps {
         src: string;
         alt: string;
         directorName: string;
-        linkedin: string;
+        linkedin?: string;
     }[]
     roles: string[];
 }

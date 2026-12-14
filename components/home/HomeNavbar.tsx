@@ -10,7 +10,7 @@ import DropDown from '@components/layout/DropDown';
 const DEPARTMENTS_ITEMS = [
   ['Machine Learning', '/departments/machine-learning'],
   ['Blockchain', '/departments/blockchain'],
-  ['Software Development', '/departments/software'],
+  ['Software Development (opens in Semester 2)', '/departments/software'],
   ['Quantitative', '/departments/quant'],
   ['External Relations', '/departments/external'],
   ['Internal Affairs', '/departments/internal'],

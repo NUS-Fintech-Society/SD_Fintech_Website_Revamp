@@ -5,6 +5,7 @@ export default interface DepartmentsData {
 interface Department {
   name: string;
   path: string;
+  notice?: string;
   logo: {
     src: string;
     alt: string;
@@ -13,13 +14,23 @@ interface Department {
   vision: string;
   directors: Director[];
   roles: string[];
+  structure?: Branch[];
   projects: Project[];
+}
+
+interface Branch {
+  name: string;
+  description: string;
+  teams: {
+    name: string;
+    leads: string[];
+  }[];
 }
 
 interface Director {
   src: string;
   alt: string;
-  linkedin: string;
+  linkedin?: string;
   directorName: string;
 }
 

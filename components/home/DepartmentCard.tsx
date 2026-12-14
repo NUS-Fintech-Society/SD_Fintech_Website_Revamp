@@ -11,6 +11,7 @@ const DepartmentCard = ({
   cardDescription,
   name,
   path,
+  notice,
   wingType,
 }: DepartmentCardProps) => {
   return (
@@ -25,6 +26,11 @@ const DepartmentCard = ({
               objectFit="cover"
               className="rounded-t-[20px]"
             />
+            {notice && (
+              <span className="absolute left-3 top-3 rounded-full bg-[#004C98] px-3 py-1 text-xs font-semibold text-white sm:text-sm">
+                {notice}
+              </span>
+            )}
           </div>
         </div>
         <div className="min-h-[135px] grow rounded-b-lg pl-4 sm:min-h-[256px] sm:pl-6">
