@@ -1,6 +1,6 @@
 export enum EXCO_ENUM {
   ADVISOR = 0,
-  PRESIDENT = 1,
+  PRESIDENTIAL_CELL = 1,
   BLOCKCHAIN = 2,
   ML = 3,
   QUANT = 4,

@@ -151,9 +151,11 @@ const AboutPage = () => {
 
         {excoData && <AdvisorCard data={excoData[EXCO_ENUM.ADVISOR].people} />}
 
-        <Title title="PRESIDENT" />
+        <Title title="PRESIDENTIAL CELL" />
 
-        {excoData && <ExcoCard data={excoData[EXCO_ENUM.PRESIDENT].people} />}
+        {excoData && (
+          <ExcoCard data={excoData[EXCO_ENUM.PRESIDENTIAL_CELL].people} />
+        )}
 
         <Title title="TECHNOLOGY WING" />
 

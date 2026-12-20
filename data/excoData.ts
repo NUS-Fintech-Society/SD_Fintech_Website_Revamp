@@ -20,12 +20,19 @@ const excoData: ExcoData = {
       ],
     },
     {
-      header: 'President',
+      header: 'Presidential Cell',
       people: [
         {
           role: 'PRESIDENT',
           name: 'Duan Shuo',
           imgSrc: '/images/about/ay2627/duan-shuo-ml.jpg',
+          linkedin: 'https://www.linkedin.com/in/shuo-duan-19b9722a7/',
+        },
+        {
+          role: 'VICE-PRESIDENT',
+          name: 'Seojin Park',
+          imgSrc: '/images/about/ay2627/seojin-park.jpg',
+          linkedin: 'https://www.linkedin.com/in/seojin-park-/',
         },
       ],
     },
@@ -50,8 +57,9 @@ const excoData: ExcoData = {
       people: [
         {
           role: 'CO-DIRECTOR (ML)',
-          name: 'Duan Shuo',
-          imgSrc: '/images/about/ay2627/duan-shuo-ml.jpg',
+          name: 'Karan Ravisankar',
+          imgSrc: '/images/about/ay2627/karan-ravisankar.jpg',
+          linkedin: 'https://www.linkedin.com/in/karan-ravi-b28b4a378/',
         },
         {
           role: 'CO-DIRECTOR (ML)',

@@ -15,9 +15,10 @@ const departmentsData: DepartmentsData = {
         'To become a leading student-driven hub for applied machine learning in fintech by leading research and development of machine learning applications tailored for financial systems and cultivating talent by equipping students with hands-on projects, mentorship, and industry exposure.',
       directors: [
         {
-          src: '/images/about/ay2627/duan-shuo-ml.jpg',
-          alt: 'Photo of Duan Shuo',
-          directorName: 'Duan Shuo',
+          src: '/images/about/ay2627/karan-ravisankar.jpg',
+          alt: 'Photo of Karan Ravisankar',
+          directorName: 'Karan Ravisankar',
+          linkedin: 'https://www.linkedin.com/in/karan-ravi-b28b4a378/',
         },
         {
           src: '/images/about/ay2627/lee-sean-joe.jpg',
